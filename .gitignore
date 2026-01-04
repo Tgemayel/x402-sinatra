@@ -1,0 +1,7 @@
+/.bundle/
+/vendor/
+/tmp/
+/log/
+.env
+.DS_Store
+*.gem
